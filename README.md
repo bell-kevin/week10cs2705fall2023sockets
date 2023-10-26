@@ -1,5 +1,7 @@
 # 
+![p](https://github.com/bell-kevin/week10cs2705fall2023sockets/blob/main/part1.PNG)
 
+![p](https://github.com/bell-kevin/week10cs2705fall2023sockets/blob/main/partTwo.PNG)
 
 == We're Using GitHub Under Protest ==
 
